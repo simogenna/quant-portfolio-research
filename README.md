@@ -112,4 +112,3 @@ of monthly returns to `qpr.load_returns`. See [`data/README.md`](data/README.md)
 
 **Simone Genna**, Investment Analyst, Private Markets & Quant ·
 [LinkedIn](https://www.linkedin.com/in/simone-genna)
-
